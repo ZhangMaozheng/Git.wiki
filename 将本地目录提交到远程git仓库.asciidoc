@@ -1,7 +1,13 @@
 1、初始化一个git的工作空间。
+
 　　git init
+
 git add
+
 git commit -m ''
+
 4、将本地仓库个远程仓库连接起来
+
 　　git remote add origin git@github.com:yourname/仓库名.git
+
 git push origin master

@@ -1,4 +1,5 @@
 先注册GitHub账号
+
 由于本地Git仓库和GitHub仓库之间的传输是通过SSH加密的，所以需要一点设置：
 第1步：创建SSH Key。在用户主目录下，看看有没有.ssh目录，如果有，再看看这个目录下有没有id_rsa和id_rsa.pub这两个文件，如果已经有了，可直接跳到下一步。如果没有，打开Shell（Windows下打开Git Bash），创建SSH Key：
 ```

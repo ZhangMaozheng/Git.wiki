@@ -10,5 +10,5 @@ $ ssh-keygen -t rsa -C "youremail@example.com"
 如果一切顺利的话，可以在用户主目录里找到.ssh目录，里面有id_rsa和id_rsa.pub两个文件，这两个就是SSH Key的秘钥对，id_rsa是私钥，不能泄露出去，id_rsa.pub是公钥，可以放心地告诉任何人。
 
 第2步：登陆GitHub，打开“Account settings”，“SSH Keys”页面(https://github.com/settings/ssh)：
-点"New SSH key"按钮，在Title里输入自定义内容，在Key文本框里粘贴id_rsa.pub文件的内容，最后点"Add SSH key"。
+点"New SSH key"按钮，在Title里输入自定义内容，在Key文本框里粘贴id_rsa.pub文件的内容，就可以添加了。
 
